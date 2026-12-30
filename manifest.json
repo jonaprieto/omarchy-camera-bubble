@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "jonaprieto.camera-bubble",
+  "name": "Camera Bubble",
+  "version": "0.1.0",
+  "author": "jonaprieto",
+  "description": "Your camera in a floating bubble you can move and resize",
+  "kinds": ["service", "bar-widget"],
+  "entryPoints": { "service": "Service.qml", "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Camera Bubble",
+    "description": "Your camera in a floating bubble you can move and resize",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
