@@ -103,15 +103,16 @@ function pickCamera(cameras, id, name) {
   return sameName || first
 }
 
-function detail(pixels) {
-  return pixels > 360 ? 720 : 360
+function detail(pixels, highDefinition) {
+  if (pixels <= 360) return 360
+  return highDefinition ? 720 : 480
 }
 
 function pickFormat(formats, height) {
   function cost(format) {
     var size = format.resolution
     return [
-      format.maxFrameRate < 24 ? 1 : 0,
+      format.maxFrameRate < 20 ? 1 : 0,
       size.height < height ? 1 : 0,
       Math.abs(size.height - height),
       Math.abs(size.width / size.height - 16 / 9),

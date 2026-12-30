@@ -257,12 +257,26 @@ BarWidget {
             }
           }
 
-          Toggle {
+          Row {
+            id: switches
             width: parent.width
-            foreground: Commons.Color.popups.text
-            label: strings.t("mirror")
-            checked: popup.settings.mirror
-            onClicked: popup.settings.mirror = !popup.settings.mirror
+            spacing: Style.space(8)
+
+            Toggle {
+              width: (switches.width - switches.spacing) * 0.42
+              foreground: Commons.Color.popups.text
+              label: strings.t("mirror")
+              checked: popup.settings.mirror
+              onClicked: popup.settings.mirror = !popup.settings.mirror
+            }
+
+            Toggle {
+              width: (switches.width - switches.spacing) * 0.58
+              foreground: Commons.Color.popups.text
+              label: strings.t("highDefinition")
+              checked: popup.settings.highDefinition
+              onClicked: popup.settings.highDefinition = !popup.settings.highDefinition
+            }
           }
 
           Text {

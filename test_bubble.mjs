@@ -55,9 +55,12 @@ assert.equal(bubble.pickCamera([builtIn, desk], "/dev/video0", "Desk Cam"), desk
 const format = (width, height, maxFrameRate, pixelFormat) => ({ resolution: { width, height }, maxFrameRate, pixelFormat })
 const raw = 17, jpeg = bubble.jpegFormat
 const small = format(640, 360, 30, raw), hd = format(1280, 720, 30, jpeg)
-const formats = [hd, format(1280, 720, 10, raw), format(640, 360, 30, jpeg), small, format(640, 480, 30, raw), format(3840, 2160, 30, jpeg)]
+const medium = format(848, 480, 20, raw)
+const formats = [hd, format(848, 480, 30, jpeg), medium, format(1280, 720, 10, raw), format(640, 360, 30, jpeg), small, format(640, 480, 30, raw), format(3840, 2160, 30, jpeg)]
 assert.equal(bubble.pickFormat(formats, bubble.detail(360)), small)
-assert.equal(bubble.pickFormat(formats, bubble.detail(361)), hd)
+assert.equal(bubble.pickFormat(formats, bubble.detail(360, true)), small)
+assert.equal(bubble.pickFormat(formats, bubble.detail(361, false)), medium)
+assert.equal(bubble.pickFormat(formats, bubble.detail(361, true)), hd)
 assert.equal(bubble.pickFormat([small], 720), small)
 
 const en = Object.keys(JSON.parse(read("i18n/en.json"))).sort()
