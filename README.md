@@ -16,7 +16,7 @@ Your camera in a floating bubble, for screen recordings, demos and calls on [Oma
 omarchy plugin add https://github.com/jonaprieto/omarchy-camera-bubble.git --enable
 ```
 
-It uses `qt6-multimedia` and `qt6-multimedia-ffmpeg`. If the bubble does not load, install them with `omarchy pkg add qt6-multimedia qt6-multimedia-ffmpeg`.
+It needs `qt6-multimedia`, which comes with Omarchy, and its `qt6-multimedia-ffmpeg` backend.
 
 ## Use
 
