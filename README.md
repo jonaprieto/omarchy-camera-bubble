@@ -38,6 +38,7 @@ o.bind("CTRL + ALT + F", "Camera bubble", "omarchy-shell jonaprieto.camera-bubbl
 - **Shape:** circle, square, wide or hexagon, with adjustable corners for square and wide.
 - **Effect:** black and white, noir, sepia, warm, cool or vivid.
 - **Size, zoom and mirror.**
+- **HD:** 720p video for a large or zoomed bubble. It is off by default because most webcams compress 720p, and decoding it takes about half a CPU core. Without HD, the plugin prefers uncompressed video up to 480p, which takes about a tenth of a core.
 - **Border:** its width, and the theme's accent or one of seven colors.
 
 ## Cameras and displays

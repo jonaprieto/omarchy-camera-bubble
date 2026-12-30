@@ -23,7 +23,7 @@ Item {
   readonly property bool cameraFailed: !!feed.item && feed.item.failed
   readonly property var currentScreen: Bubble.pickScreen(Quickshell.screens, saved.screenName)
   readonly property var bubble: bubbles.instances.find(function(window) { return window.current }) || null
-  readonly property int detail: Bubble.detail(size * zoom * (bubble ? bubble.devicePixelRatio : 1))
+  readonly property int detail: Bubble.detail(size * zoom * (bubble ? bubble.devicePixelRatio : 1), saved.highDefinition)
   readonly property real zoom: Bubble.clamp(saved.zoom, 1, 3)
   readonly property int size: Bubble.clampSize(saved.size)
   readonly property string shape: Bubble.shapes.indexOf(saved.shape) >= 0 ? saved.shape : "circle"
@@ -78,6 +78,7 @@ Item {
       property real roundness: 0.3
       property real zoom: 1
       property bool mirror: true
+      property bool highDefinition: false
       property real borderWidth: 4
       property string borderColor: "accent"
     }

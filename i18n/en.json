@@ -25,5 +25,6 @@
   "percent": "%1%",
   "times": "%1×",
   "mirror": "Mirror",
+  "highDefinition": "HD, more CPU",
   "hint": "Drag the bubble to move it. Drag its edge or scroll to resize it."
 }

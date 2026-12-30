@@ -25,5 +25,6 @@
   "percent": "%1%",
   "times": "%1×",
   "mirror": "Espejo",
+  "highDefinition": "HD, más CPU",
   "hint": "Arrastra la burbuja para moverla. Arrastra su borde o usa la rueda para cambiar el tamaño."
 }
